@@ -1,2 +1,2 @@
 # Resume-builder
-resume maker web application
+“Dynamic resume builder web app for creating professional resumes quickly and easily.”
